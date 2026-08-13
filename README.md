@@ -48,7 +48,7 @@ pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 jupyter notebook Loan_Approval_Predictor.ipynb
 ```
 
-3. Run the notebook cells in order to reproduce the full workflow.
+Run the notebook cells in order to reproduce the full workflow.
 
 ---
 
@@ -407,7 +407,6 @@ Here's how the 5 models generally trade off:
 - **Random Forest** and **XGBoost** usually offer the best blend of strong accuracy and explainability through feature importance.
 
 > **Recommendation for real-world deployment:** Even if SVM or KNN edges ahead in a given run, **Random Forest** is a strong practical choice for a bank, because its accuracy is close to the top performers while still being explainable. If the bank's priority is squeezing out the last bit of accuracy and explainability is handled separately, **XGBoost** is worth considering too.
-
 > **Important real-world note:** Before deploying any model, banks must also check it for fairness — for example, making sure it doesn't unfairly reject people based on gender. This is beyond the scope of this beginner notebook, but it is a very important next step.
 
 ---
