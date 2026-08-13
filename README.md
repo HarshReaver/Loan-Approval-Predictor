@@ -6,7 +6,6 @@ A small machine learning project that predicts whether a loan will be approved u
 
 - `Loan_Approval_Predictor.ipynb` — Jupyter notebook with the full analysis and modeling pipeline.
 - `loan_dataset.csv` — Dataset used for training and evaluation.
-- `LICENSE` — Project license.
 
 ## Requirements
 
